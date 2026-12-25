@@ -1,0 +1,29 @@
+Q01_Total
+TITLE-ABS-KEY( "incomplete data" OR "missing data" OR "data imputation" OR "missing value imputation" OR "data completion" ) AND PUBYEAR > 1999 AND PUBYEAR < 2027
+
+Q02_ML
+TITLE-ABS-KEY( ( "incomplete data" OR "missing data" OR "data imputation" OR "missing value imputation" OR "data completion" ) AND ( "machine learning" OR "supervised learning" OR "unsupervised learning" OR "random forest" OR "XGBoost" OR "gradient boosting" OR "decision tree" OR "support vector machine" OR "SVM" OR "naive bayes" OR "k-nearest neighbor" OR "k-NN" ) ) AND PUBYEAR > 1999 AND PUBYEAR < 2027
+
+Q03_DL
+TITLE-ABS-KEY( ( "incomplete data" OR "missing data" OR "data imputation" OR "missing value imputation" OR "data completion" ) AND ( "deep learning" OR "neural network" OR "generative model" OR "autoencoder" OR "variational autoencoder" OR "GAN" OR "transformer" ) ) AND PUBYEAR > 1999 AND PUBYEAR < 2027
+
+Q04_ML_or_DL
+TITLE-ABS-KEY( ( "incomplete data" OR "missing data" OR "data imputation" OR "missing value imputation" OR "data completion" ) AND ( "machine learning" OR "supervised learning" OR "unsupervised learning" OR "random forest" OR "XGBoost" OR "gradient boosting" OR "decision tree" OR "support vector machine" OR "SVM" OR "naive bayes" OR "k-nearest neighbor" OR "k-NN" OR "deep learning" OR "neural network" OR "generative model" OR "autoencoder" OR "variational autoencoder" OR "GAN" OR "transformer" ) ) AND PUBYEAR > 1999 AND PUBYEAR < 2027
+
+Q05_AE
+TITLE-ABS-KEY(("incomplete data" OR "missing data" OR "data imputation" OR "missing value imputation" OR "data completion") AND ("autoencoder" OR "AE")) AND PUBYEAR > 1999 AND PUBYEAR < 2027
+
+Q06_GAN
+TITLE-ABS-KEY(("incomplete data" OR "missing data" OR "data imputation" OR "missing value imputation" OR "data completion") AND ("GAN" OR "generative adversarial network")) AND PUBYEAR > 1999 AND PUBYEAR < 2027
+
+Q07_VAE
+TITLE-ABS-KEY(("incomplete data" OR "missing data" OR "data imputation" OR "missing value imputation" OR "data completion") AND ("variational autoencoder" OR "VAE")) AND PUBYEAR > 1999 AND PUBYEAR < 2027
+
+Q08_Diffusion
+TITLE-ABS-KEY(("incomplete data" OR "missing data" OR "data imputation" OR "missing value imputation" OR "data completion") AND ("diffusion model" OR "score-based generative model")) AND PUBYEAR > 1999 AND PUBYEAR < 2027
+
+Q09_Other_selected_terms
+TITLE-ABS-KEY(("incomplete data" OR "missing data" OR "data imputation" OR "missing value imputation" OR "data completion") AND ("normalizing flow" OR "flow-based model" OR "masked autoencoder" OR "BERT imputation" OR "Transformer")) AND PUBYEAR > 1999 AND PUBYEAR < 2027
+
+Q10_MAR_MNAR_phrases
+TITLE-ABS-KEY( ( "incomplete data" OR "missing data" OR "data imputation" OR "missing value imputation" OR "data completion" ) AND ( {missing at random} OR {missing not at random} OR {not missing at random} ) ) AND PUBYEAR > 1999 AND PUBYEAR < 2027
