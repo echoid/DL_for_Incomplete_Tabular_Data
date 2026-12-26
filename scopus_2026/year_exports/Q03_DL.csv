@@ -1,0 +1,35 @@
+﻿Scopus-10-分析-年份
+
+"您的检索式: (TITLE-ABS-KEY( ( ""incomplete data"" OR ""missing data"" OR ""data imputation"" OR ""missing value imputation"" OR ""data completion"" ) AND ( ""deep learning"" OR ""neural network"" OR ""generative model"" OR ""autoencoder"" OR ""variational autoencoder"" OR ""GAN"" OR ""transformer"" ) ) AND PUBYEAR > 1999 AND PUBYEAR < 2027)"
+
+
+检索结果数量: 10
+
+"年份",
+"2026","1761"
+"2025","1669"
+"2024","1040"
+"2023","821"
+"2022","675"
+"2021","537"
+"2020","398"
+"2019","294"
+"2018","193"
+"2017","117"
+"2016","81"
+"2015","67"
+"2014","56"
+"2013","73"
+"2012","53"
+"2011","50"
+"2010","43"
+"2009","35"
+"2008","50"
+"2007","46"
+"2006","47"
+"2005","50"
+"2004","28"
+"2003","24"
+"2002","13"
+"2001","23"
+"2000","22"

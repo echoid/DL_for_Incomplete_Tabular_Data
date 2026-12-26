@@ -1,0 +1,82 @@
+family,study_title,setting_or_task,evidence,mask,dataset_examples,metrics
+VAE,MIWAE: Deep generative modelling and imputation of incomplete data sets,"Tabular, image",T,Random,"UCI, MNIST","MSE, log likelihood"
+VAE,VAEM: a Deep Generative Model for Heterogeneous Mixed Type Data,Tabular,T,Random,"Bank, Boston, Avocado, Energy, MIMIC-III","NLL, imputation error"
+VAE,Handling incomplete heterogeneous data using vaes,Tabular,T,MCAR,"Adult, Default, Letter, Spam, Breast, Wine","NRMSE, category and ordinal errors"
+VAE,Imitative Non-Autoregressive Modeling for Trajectory Forecasting and Imputation,Trajectories,,Trajectory gaps,"Basketball, traffic, billiards","L2, Trajectory metrics"
+VAE,Identifiable Generative models for Missing Not at Random Data Imputation,"Ratings, responses",L,MNAR,"Synthetic, Yahoo! R3, Eedi",MSE
+VAE,Variational auto-encoders based on the shift correction for imputation of specific missing in multivariate time series,Time series,,Value-based masks,"Beijing weather and air, KDD, PhysioNet","RMSE, AUC, SMAPE"
+VAE,Variational Auto-Decoder: A Method for Neural Generative Modeling from Incomplete Data,"Simulation, multimodal",,MCAR,"Synthetic vectors, Menpo2D, MOSEI, Fashion-MNIST",MSE
+VAE,VAEs in the Presence of Missing Data,Image,,"MCAR, MNAR","MNIST, SVHN","LL, MSE"
+VAE,not-MIWAE: Deep Generative Modelling with Missing not at Random Data,"Tabular, image",T,MNAR,"UCI, SVHN, Yahoo!","RMSE, MSE, log likelihood"
+VAE,Deep Generative Missingness Pattern-Set Mixture Models,Tabular,T,"MCAR, MNAR","Adult, Letter, Wine, Breast, Credit, Spam",RMSE on normalized data
+VAE,MIVAE: Multiple imputation based on variational auto-encoder,"Tabular, image",T,MAR,"Bias, CropMapping, Adult, MNIST","RMSE, F-score"
+VAE,Joint variational autoencoders for multimodal imputation and embedding,Cross-modal,,Missing modality,"Simulated, mouse cortex, human brain","LTA, FOSCTTM, AUROC, Corr., JS Dist."
+VAE,Data imputation in IoT using spatio-temporal variational auto-encoder,Spatiotemporal,,Sensor gaps,"IoT, PRSA, GHG","RMSE, MAE, NMSE"
+VAE,Training Variational Autoencoders for Population Synthesis in Public Health with Missing Data,Population synthesis,,Partial records,U.S. Census PUMS,"Marginal overlap, t-SNE"
+VAE,Unsupervised Imputation of Non-Ignorably Missing Data Using Importance-Weighted Autoencoders,"Tabular, EHR",T,"MCAR, MAR, MNAR","Synthetic, UCI, PhysioNet","Mean L_1, bias"
+VAE,Unsupervised data imputation with multiple importance sampling variational autoencoders,Image,,Random masks,"MNIST, Fashion-MNIST, Omniglot","NLL, ACC, F1"
+VAE,Environmental Data Imputation via Temporal VAE with Learned Missing Value Representations,Time Series,,"MCAR, MAR, MNAR",EPA Air Quality,"RMSE, MAE, NMAE, correlation metrics"
+GAN,Conditional Generative Adversarial Nets,Generation,,-,"MNIST, MIR Flickr",Parzen LL (MNIST)
+GAN,VIGAN: Missing view imputation with generative adversarial networks,Multi-view,,Missing view,"MNIST, SSADDA interviews","RMSE, Hamming error"
+GAN,GAIN: Missing data imputation using generative adversarial nets,Tabular,T,MCAR,"Breast, Spam, Letter, Credit, News","RMSE, AUROC"
+GAN,Airline Passenger Name Record Generation using Generative Adversarial Networks,Synthesis,,-,Airline PNR,Dist. similarity
+GAN,Synthesizing missing PET from MRI with cycle-consistent generative adversarial networks for Alzheimer’s disease diagnosis,"Healthcare, Image",,-,"ADNI-1, ADNI-2",Cls. metrics
+GAN,Multivariate time series imputation with generative adversarial networks,"Healthcare, Environmental",,-,"PhysioNet 2012, KDD Cup 2018","MSE, AUC"
+GAN,Data imputation of wind turbine using generative adversarial nets with deep learning models,Wind speed,,-,Wind farm SCADA,"MAE, MSE, NRMSE"
+GAN,MisGAN: Learning from incomplete data with generative adversarial networks,Images,L,MCAR,"MNIST, CIFAR-10, CelebA","FID, image recovery"
+GAN,HexaGAN: Generative adversarial nets for real world classification,"Tabular, image",T,MCAR,"UCI, MNIST","RMSE, F1"
+GAN,Conditional Wasserstein GAN-based Oversampling of Tabular Data for Imbalanced Learning,Oversampling,,-,Credit scoring datasets,Classifier ranking
+GAN,Time-series imputation and prediction with bi-directional generative adversarial networks,Longitudinal,,-,"UCI Air Quality, pediatric EHR",MAE
+GAN,Adversarial recurrent time series imputation,"Healthcare, Environmental",,MCAR/MNAR,"PhysioNet ICU, UrbanAir","MAE, MRE, AUC"
+GAN,Modified GAN model for traffic missing data imputation,Transportation,,MCAR,Guangzhou OpenITS,"MAE, RMSE, MAPE"
+GAN,GAMIN: Generative Adversarial Multiple Imputation Network for Highly Missing Data,Images,,MCAR,"MNIST, CelebA","RMSE, ACC"
+GAN,PC-GAIN: Pseudo-label conditional generative adversarial imputation networks for incomplete data,"Tabular, image",T,MCAR,"Eight UCI tables, MNIST","RMSE, ACC, FID"
+GAN,Generative semi-supervised learning for multivariate time series imputation,Time series,,MCAR,"Localization, PhysioNet, KDD","RMSE, MAE, AUC"
+GAN,A generative adversarial network for travel times imputation using trajectory data,"TTI-GAN, travel time",,-,Didi trajectories,"RMSE, WD, KS"
+GAN,IGANI: Iterative generative adversarial networks for imputation with application to traffic data,Traffic sensors,,MCAR,"Guangzhou traffic, Portland loops",MAE
+GAN,Recovering from missing data in population imaging--Cardiac MR image imputation via conditional generative adversarial nets,Healthcare imaging,,-,"UK Biobank, ACDC","SSIM, PSNR"
+GAN,SolarGAN: Multivariate Solar Data Imputation Using Generative Adversarial Network,Renewable energy,,MCAR,GEFCom 2014 Solar Track,"MSE, RMSE"
+GAN,MaWGAN: A Generative Adversarial Network to Create Synthetic Data from Datasets with Missing Data,Synthesis,,MCAR,"Iris, WIMD, Letter","Fréchet dist., likeness"
+GAN,Generative Adversarial Network for Imputation of Road Network Traffic State Data,Transportation,,MCAR,Seattle traffic speed,"MAE, RMSE, MAPE"
+GAN,Multiple imputation method of missing credit risk assessment data based on generative adversarial networks,MGAIN (Zhao),T,Random,"Bank credit, firm attributes","MAE, RMSE"
+GAN,Missing data imputation framework for bridge structural health monitoring based on slim generative adversarial networks,Bridge sensors,,"Random, gaps",Bridge monitoring data,"RMSE, MAE, ACC"
+GAN,Univariate time series missing data imputation using Pix2Pix GAN,Time series,,-,Univariate time series,"MAE, RMSE, ASMAPE"
+GAN,MDA GAN: Adversarial-learning-based 3-D seismic data interpolation and reconstruction for complex missing,Geoscience,,MCAR,"SEG C3, Mobil AVO, NZ Kerry, F3 NL","SSIM, PSNR"
+GAN,STA-GAN: a spatio-temporal attention generative adversarial network for missing value imputation in satellite data,Remote sensing,,-,"AVHRR SST, OC-CCI Chl-a","MAE, RMSE"
+GAN,Deep convolutional generative adversarial networks for traffic data imputation encoding time series as images,Transportation,,-,PeMS traffic data,"MAE, RMSE, MRE"
+GAN,ImputeGAN: Generative adversarial network for multivariate time series imputation,Time Series,,-,"ETTh1/2, ETTm1, ECL, Weather","MSE, MAE"
+GAN,FragmGAN: Generative adversarial nets for fragmentary data imputation and prediction,Tabular,T,"MCAR, MAR","Breast, Spam, Letter, Credit, News",RMSE
+GAN,Improved generative adversarial imputation networks for missing data,MGAIN (Qin),T,MCAR,"UCI, air quality, MNIST","RMSE, AUC"
+GAN,Missing data imputation for industrial time series with adaptive median iteration based on generative adversarial networks,Industrial process,,MCAR,"Industrial hydrocracking, SRU","RMSE, MAE, MSE"
+GAN,Imputation Missing Stock Prices Using Generative Adversarial Networks and Attention Mechanism,Stock series,,MCAR,Indonesia stock data (OHLCV),"RMSE, MAE, MRE"
+Diffusion,Csdi: Conditional score-based diffusion models for probabilistic time series imputation,Time series,L,Temporal masks,"PhysioNet, Beijing Air Quality","CRPS, MAE"
+Diffusion,Diffusion-based Time Series Imputation and Forecasting with Structured State Space Models,Time series,,"Random, blocks","PTB-XL, MuJoCo, Electricity","MAE, RMSE, MSE"
+Diffusion,Diffusion models for missing value imputation in tabular data,Tabular,T,-,"Census, Diabetes, COVID-19, four numeric tables","RMSE, Error rate"
+Diffusion,MissDiff: Training Diffusion Models on Tabular Data with Missing Values,"Tabular, EHR",T,-,"Census (imputation), MIMIC-IV-ED and synthetic data (generation)","RMSE, fidelity, utility"
+Diffusion,An Observed Value Consistent Diffusion Model for Imputing Missing Values in Multivariate Time Series,Time series,,Temporal masks,"AQI, AQI-36, PEMS-BAY, CER-E, Healthcare","MAE, MSE, MRE"
+Diffusion,Non-autoregressive Conditional Diffusion Models for Time Series Prediction,Forecasting,,Future steps,"NorPool, Caiso, Weather, Wind, Traffic, Electricity, ETTh1, ETTm1, Exchange",MSE
+Diffusion,PriSTI: A Conditional Diffusion Framework for Spatiotemporal Imputation,Spatiotemporal imputation,,"Points, blocks","AQI-36, METR-LA, PEMS-BAY","MAE, MSE, CRPS"
+Diffusion,Diffusion-based Missing-view Generation With the Application on Incomplete Multi-view Clustering,Multi-view clustering,,Missing view,"Caltech7, NH-face, Multi-Modal CelebA-HQ, Carl","RMSE, NMSE, PSNR, ACC, NMI, PUR"
+Diffusion,DiffLight: A Partial Rewards Conditioned Diffusion Model for Traffic Signal Control with Missing Data,Traffic control,,"Random, spatial","Hangzhou, Jinan",Average Travel Time (ATT)
+Diffusion,Self-Supervision Improves Diffusion Models for Tabular Data Imputation,Tabular,T,"MCAR, MAR, MNAR",17 UCI and Kaggle tables,RMSE
+Diffusion,A Flexible Generative Model for Heterogeneous Tabular EHR with Missing Modality,EHR synthesis,,Missing modality,"MIMIC-III, eICU","R^2, MMD, AUROC, AUPR"
+Diffusion,Rethinking the Diffusion Models for Numerical Tabular Data Imputation from the Perspective of Wasserstein Gradient Flow,Tabular,T,"MCAR, MAR, MNAR",Eight numeric UCI tables,"MAE, Wasserstein distance"
+Diffusion,MTSCI: A Conditional Diffusion Model for Multivariate Time Series Consistent Imputation,Multivariate Time series,,"Points, blocks","ETT , Weather , METR-LA","MAE, RMSE, MAPE, CRPS"
+Diffusion,Rethinking the Diffusion Models for Missing Data Imputation: A Gradient Flow Perspective,Tabular,T,"MCAR, MAR, MNAR",Eight numeric UCI tables,"MAE, Wasserstein distance"
+Diffusion,DiffPuter: An EM-Driven Diffusion Model for Missing Data Imputation,Tabular,T,"MCAR, MAR, MNAR","Nine tables, e.g., Adult, News","MAE, RMSE, Accuracy"
+Diffusion,MissDDIM: Deterministic and Efficient Conditional Diffusion for Tabular Data Imputation,Tabular,T,10-70%,"Adult, Banknote, California, Letter, Student","RMSE, weighted F1, MAE"
+Diffusion,TabDiff: A Mixed-type Diffusion Model for Tabular Data Generation,Target recovery,L,Target column,"Seven tables, e.g., Adult, Default","AUC, RMSE"
+Diffusion,Diffusion-driven Incomplete Multimodal Learning for Air Quality Prediction,Air quality prediction,,-,"MMAir, Beijing, London","MAE, RMSE, Accuracy,F1"
+Diffusion,RefiDiff: Progressive Refinement Diffusion for Efficient Missing Data Imputation,Tabular,T,"MCAR, MAR, MNAR","Nine tables, e.g., Adult, Default","MAE, RMSE; Accuracy"
+Diffusion,Harpoon: Generalised Manifold Guidance for Conditional Tabular Diffusion,Tabular,T,"MCAR, MAR, MNAR","Eight tables, e.g., Adult, Letter","MSE, accuracy"
+Other,MCFlow: Monte Carlo Flow Models for Data Imputation,Imputation,T,MCAR (20% on UCI),"Credit, News, Letter, MNIST, CIFAR-10, CelebA",RMSE
+Other,Accurate Imputation and Efficient Data Acquisition with Transformer-based VAEs,Imputation,T,Random (30%),"Boston, Concrete, Energy, Wine, MNIST, Eedi","NRMSE, error rate on Eedi"
+Other,Multivariate Time Series Imputation With Transformers,Time series imputation,,"Bernoulli holdout (ICU), prior-month gaps (air)","PhysioNet 2012, Beijing Air Quality",MAE
+Other,EMFlow: Data Imputation in Latent Space via EM and Deep Flow Models,Imputation,T,"MCAR and MAR on UCI, MCAR on images","News, Letter, Concrete, Wine, MNIST, CIFAR-10",RMSE
+Other,One Model to Synthesize Them All: Multi-Contrast Multi-Scale Transformer for Missing Data Imputation,MRI synthesis,,Whole contrasts withheld,"IXI, BraTS 2021","PSNR, SSIM, LPIPS"
+Other,TabMT: Generating Tabular Data with Masked Transformers,Table synthesis,,Random (25% in training on Adult and King),"15 TabDDPM benchmarks, including Adult and King","Utility (F1, R^2), privacy (DCR)"
+Other,Language Models are Realistic Tabular Data Generators,Table synthesis,,-,"Travel, Sick, HELOC, Adult, Diabetes, California Housing","Accuracy, MSE, discriminator accuracy"
+Other,CTDI: CNN-Transformer-Based Spatial-Temporal Missing Air Pollution Data Imputation,Sensor imputation,,Simulated gaps and replayed daily masks,Hong Kong air pollution records,MAPE
+Other,Missing Data Imputation by Reducing Mutual Information with Rectified Flows,Distribution recovery,,"MCAR, MAR, MNAR","Ten UCI tables, including Wine and Energy",MMD
+Other,CACTI: Leveraging Copy Masking and Contextual Information to Improve Tabular Data Imputation,Imputation,T,"MCAR, MAR, MNAR","Ten tables, including Adult, Letter and Default","R^2, RMSE, Wasserstein distance"
+Other,Not Another Imputation Method: A Transformer-Based Model for Missing Values in Tabular Datasets,Classification,,MCAR with separate train and test rates,"Adult, Bank Marketing, Online Shoppers, Seismic Bumps, Spambase",AUROC

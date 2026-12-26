@@ -2,6 +2,19 @@
 
 [Figure 1](figures/Figure_1_2026.pdf) compares learning-related keyword groups. [Figure 3](figures/Figure_3_2026.pdf) tracks explicit mentions of missingness mechanisms. The plots describe indexed vocabulary across disciplines. A match alone cannot establish the use of a method, the type of data, or the mechanism that generated missing values.
 
+## Check the source counts
+
+The [ten Year exports](year_exports/) contain query headers and aggregate counts from the 25 December 2026 searches. The original interface labels are in Chinese. The year/count rows supply the data. The number in the header is not the total number of records.
+
+From this directory, run the following commands to compare every annual cell, including absent years, and redraw the plots from the individual exports.
+
+```sh
+python -B verify_counts.py
+python -B plot_scopus_2026.py --exports year_exports --out figures_from_exports
+```
+
+For Figure 3, summing Q10 over the full window and dividing by the corresponding Q01 total gives 1,861 / 62,452 = 2.98%. This is the share of records matching the full phrases. It does not measure how often models account for missingness.
+
 ## Reproduce the figures offline
 
 Run the following command from this directory with Python, NumPy and Matplotlib. The reference environment used Python 3.10.16, NumPy 2.2.3 and Matplotlib 3.10.0.
@@ -16,7 +29,7 @@ The script checks the annual counts and writes vector PDFs and PNG previews to a
 
 The [ten Advanced Search queries](Scopus_2026_queries.txt) correspond to the columns in [annual_counts.csv](annual_counts.csv). The snapshot uses the export date of 25 December 2026. Publication years span 2000 through 2026. Treat 2026 as provisional. A later search can also change earlier counts as indexing evolves.
 
-Run each TITLE-ABS-KEY expression separately in Scopus on the same day. Include all matching records without further subject, language, document type, source or manual screening filters. Export the Year breakdown from Analyze search results. Use the annual rows, ignoring the header count. Name each CSV after the query label, for example Q01_Total.csv. To draw a new snapshot from your private exports, run the following command with a directory containing those ten files.
+Run each TITLE-ABS-KEY expression separately in Scopus on the same day. Include all matching records without further subject, language, document type, source or manual screening filters. Export the Year breakdown from Analyze search results. Use the annual rows, ignoring the header count. Name each CSV after the query label, for example Q01_Total.csv. To draw a new snapshot from your own exports, run the following command with a directory containing those ten files.
 
 ~~~sh
 python -B plot_scopus_2026.py --exports /path/to/exports --out new_snapshot

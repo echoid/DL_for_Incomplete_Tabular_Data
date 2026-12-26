@@ -1,0 +1,35 @@
+﻿Scopus-10-分析-年份
+
+"您的检索式: (TITLE-ABS-KEY( ( ""incomplete data"" OR ""missing data"" OR ""data imputation"" OR ""missing value imputation"" OR ""data completion"" ) AND ( ""machine learning"" OR ""supervised learning"" OR ""unsupervised learning"" OR ""random forest"" OR ""XGBoost"" OR ""gradient boosting"" OR ""decision tree"" OR ""support vector machine"" OR ""SVM"" OR ""naive bayes"" OR ""k-nearest neighbor"" OR ""k-NN"" ) ) AND PUBYEAR > 1999 AND PUBYEAR < 2027)"
+
+
+检索结果数量: 10
+
+"年份",
+"2026","1965"
+"2025","1819"
+"2024","1234"
+"2023","917"
+"2022","761"
+"2021","627"
+"2020","529"
+"2019","394"
+"2018","291"
+"2017","200"
+"2016","173"
+"2015","153"
+"2014","105"
+"2013","63"
+"2012","91"
+"2011","66"
+"2010","67"
+"2009","48"
+"2008","54"
+"2007","37"
+"2006","42"
+"2005","26"
+"2004","23"
+"2003","18"
+"2002","7"
+"2001","10"
+"2000","5"

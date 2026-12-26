@@ -1,0 +1,35 @@
+﻿Scopus-10-分析-年份
+
+"您的检索式: (TITLE-ABS-KEY( ( ""incomplete data"" OR ""missing data"" OR ""data imputation"" OR ""missing value imputation"" OR ""data completion"" ) AND ( ""machine learning"" OR ""supervised learning"" OR ""unsupervised learning"" OR ""random forest"" OR ""XGBoost"" OR ""gradient boosting"" OR ""decision tree"" OR ""support vector machine"" OR ""SVM"" OR ""naive bayes"" OR ""k-nearest neighbor"" OR ""k-NN"" OR ""deep learning"" OR ""neural network"" OR ""generative model"" OR ""autoencoder"" OR ""variational autoencoder"" OR ""GAN"" OR ""transformer"" ) ) AND PUBYEAR > 1999 AND PUBYEAR < 2027)"
+
+
+检索结果数量: 10
+
+"年份",
+"2026","2979"
+"2025","2778"
+"2024","1823"
+"2023","1405"
+"2022","1172"
+"2021","944"
+"2020","769"
+"2019","592"
+"2018","407"
+"2017","277"
+"2016","232"
+"2015","199"
+"2014","144"
+"2013","124"
+"2012","127"
+"2011","110"
+"2010","101"
+"2009","77"
+"2008","93"
+"2007","74"
+"2006","82"
+"2005","73"
+"2004","47"
+"2003","40"
+"2002","17"
+"2001","32"
+"2000","27"
